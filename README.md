@@ -5,6 +5,7 @@ Marketplace de plugins de negócio da Analizza.
 | Plugin | Descrição |
 | --- | --- |
 | `analizza-leiloes` | Skills para análise de leilão de imóveis |
+| `analizza-ads` | Skills para criar e acompanhar anúncios pagos no Instagram |
 
 ## Instalação por harness
 
@@ -13,6 +14,7 @@ Marketplace de plugins de negócio da Analizza.
 ```bash
 claude plugin marketplace add analizza-ai/business-marketplace
 claude plugin install analizza-leiloes@business-marketplace
+claude plugin install analizza-ads@business-marketplace
 ```
 
 Para atualizar depois:
@@ -49,7 +51,15 @@ O `agy` reconhece este repositório como um diretório de plugins em lote (bulk 
 | --- | --- |
 | `analizza` | Recebe edital, matrícula, anúncio ou print de um lote de leilão — em PDF, imagem ou texto — e devolve um mapa de riscos. Cada apontamento traz o trecho literal que o originou, a consequência prática, a aula do curso que explica aquele risco e o que fazer a respeito. Fecha com um veredito de triagem: passa, cuidado ou não arremate. Também lista o que o material fornecido não permite verificar. |
 
+## Skills do plugin `analizza-ads`
+
+| Skill | O que faz |
+| --- | --- |
+| `insta-ads` | Cria um anúncio pago no Instagram pelo Gerenciador de Anúncios, sem aparecer na grade do perfil. Pergunta o valor diário máximo e se a pessoa quer acompanhar os números todo dia, monta artes, texto e público, publica só com aprovação, confere o post e entrega o link. Precisa do Claude com acesso ao Chrome da pessoa, já logado na Meta. |
+
 ## Publicando uma versão
+
+`make tag` e o workflow de release cobrem hoje só o `analizza-leiloes`.
 
 `make tag` sobe a `version` nos dois manifestos (`.claude-plugin/plugin.json` e
 `.codex-plugin/plugin.json`), valida, commita e cria a tag
@@ -81,6 +91,7 @@ plugins/analizza-leiloes/
 ├── .claude-plugin/plugin.json      # manifesto do plugin (Claude Code)
 ├── .codex-plugin/plugin.json       # manifesto do plugin (Codex)
 └── skills/                         # uma pasta por skill, fonte única para os dois harnesses
+plugins/analizza-ads/               # mesma estrutura, skill insta-ads
 tools/                              # validador do catálogo e dos manifestos multi-harness
 docs/superpowers/specs/             # decisões de design
 docs/superpowers/plans/             # planos de implementação

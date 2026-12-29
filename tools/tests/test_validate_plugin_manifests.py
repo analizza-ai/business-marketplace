@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from tools.validate_plugin_manifests import carregar_manifesto, validar_manifestos
 
 
@@ -83,9 +85,10 @@ def test_manifesto_ausente_e_reportado(tmp_path: Path, capsys):
     assert f"manifesto ausente ou inválido: {caminho}" in capsys.readouterr().out
 
 
-def test_manifestos_reais_respeitam_o_contrato():
+@pytest.mark.parametrize("plugin", ["analizza-leiloes", "analizza-ads"])
+def test_manifestos_reais_respeitam_o_contrato(plugin: str):
     raiz = Path(__file__).resolve().parents[2]
-    plugin_dir = raiz / "plugins/analizza-leiloes"
+    plugin_dir = raiz / "plugins" / plugin
     claude = json.loads((plugin_dir / ".claude-plugin/plugin.json").read_text())
     codex = json.loads((plugin_dir / ".codex-plugin/plugin.json").read_text())
     assert validar_manifestos(claude, codex, plugin_dir) == []

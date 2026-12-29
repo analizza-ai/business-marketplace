@@ -1,0 +1,34 @@
+{
+  "name": "analizza-ads",
+  "version": "0.1.0",
+  "description": "Skills da Analizza para criar e acompanhar anúncios pagos no Instagram",
+  "author": {
+    "name": "Diego Lirio",
+    "email": "diegolirio.dl@gmail.com"
+  },
+  "homepage": "https://github.com/analizza-ai/business-marketplace",
+  "repository": "https://github.com/analizza-ai/business-marketplace",
+  "keywords": [
+    "instagram",
+    "anúncios",
+    "meta ads",
+    "analizza"
+  ],
+  "skills": "./skills/",
+  "hooks": {},
+  "interface": {
+    "displayName": "Analizza Ads",
+    "shortDescription": "Anúncios pagos no Instagram",
+    "longDescription": "Cria anúncios no Instagram pelo Gerenciador de Anúncios, sem aparecer no perfil, confere a publicação e acompanha os números.",
+    "developerName": "Diego Lirio",
+    "category": "Business",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Crie um anúncio no Instagram para este link."
+    ],
+    "brandColor": "#4A1FB8"
+  }
+}
