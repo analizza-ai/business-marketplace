@@ -55,7 +55,7 @@ O `agy` reconhece este repositório como um diretório de plugins em lote (bulk 
 
 | Skill | O que faz |
 | --- | --- |
-| `insta-airbnb-ads` | Recebe o link de uma casa no Airbnb, busca fotos, destaques, datas e preços, monta as artes com as melhores fotos e publica o anúncio no Instagram pela Meta, sem aparecer na grade do perfil. Pergunta o valor diário máximo e se a pessoa quer acompanhar os números todo dia, publica só com aprovação e entrega o link do post. Precisa do Claude com acesso ao Chrome da pessoa, já logado na Meta. |
+| `insta-airbnb-ads` | Recebe o link de uma casa no Airbnb, busca fotos, destaques, datas e preços, monta as artes com as melhores fotos e publica o anúncio no Instagram pela Meta, sem aparecer na grade do perfil. Depois de ler o anúncio, pergunta a foto de capa, o destaque, as datas, o valor diário máximo e se a pessoa quer acompanhar os números todo dia. Publica só com aprovação e entrega o link do post. Precisa do Claude com acesso ao Chrome da pessoa, já logado na Meta. |
 
 ## Publicando uma versão
 

@@ -27,37 +27,50 @@ Abrir o link no Chrome da pessoa (Claude in Chrome) e anotar:
 
 **Datas e preços:** olhar feriados e fins de semana dos próximos meses. Para cada data, abrir `?check_in=AAAA-MM-DD&check_out=AAAA-MM-DD&adults=N` e ler o **total** na tela. Usar em N a **lotação máxima** da casa, salvo se a pessoa pedir outra. Data indisponível fica fora. Nunca calcular nem estimar preço.
 
-## 3. Perguntas
+## 3. Olhar as fotos
 
-Usar o cartão de perguntas (AskUserQuestion), no máximo 4 por vez. Não perguntar o que o link já respondeu.
+Abrir todas as fotos do anúncio e olhar uma a uma. Montar uma sugestão para cada arte e de 2 a 4 candidatas a capa. Critérios: luz do dia, boa resolução, ambiente arrumado, sem pessoas, e espaço calmo para o texto.
 
-1. **Qual o valor diário máximo?** Mínimo da Meta, R$ 10, R$ 20, R$ 50. É um teto: nunca passar dele.
-2. **Quer acompanhar os números diariamente?** Todo dia às 11h; todo dia em outro horário; só um resumo no fim; não.
-3. **Quais datas destacar?** Mostrar as livres que encontrou, com os totais. Várias respostas.
-4. **Até quando o anúncio roda?** 7 dias, 14 dias, até a véspera da data principal.
-
-Depois, só se faltar: qual perfil do Instagram assina e de quais regiões vêm os hóspedes (sugerir as cidades grandes a até 3 ou 4 horas de carro).
-
-Se o mínimo da Meta passar do teto, parar e perguntar.
-
-## 4. Escolher as fotos
-
-Abrir todas as fotos do anúncio e olhar uma a uma. Critérios: luz do dia, boa resolução, ambiente arrumado, sem pessoas, e espaço calmo para o texto.
-
-| Arte | Foto |
+| Arte | Sugestão |
 | --- | --- |
 | Capa | a mais forte da casa: piscina, vista, fachada ou área externa |
 | 2 | o segundo motivo para alugar: churrasqueira, varanda, sala |
 | 3 | o melhor quarto, de preferência com ar visível |
 | 4, datas | outra foto da área externa, diferente da capa |
 
+## 4. Perguntas, depois de ler o anúncio
+
+Primeiro contar em 3 ou 4 linhas o que encontrou: a casa, os pontos fortes, as datas livres com os totais e qualquer coisa estranha (preço que varia, nota baixa, informação que não bate com as fotos). Depois perguntar com o cartão de perguntas (AskUserQuestion), no máximo 4 por vez. As opções saem **do anúncio lido**, com a recomendada em primeiro. Não perguntar o que já está claro.
+
+**Bloco 1, o anúncio:**
+1. **Qual é a foto principal (capa)?** De 2 a 4 candidatas, descritas de modo que a pessoa reconheça ("piscina vista da varanda"). Se der, mandar antes uma imagem com as candidatas numeradas.
+2. **Qual é o destaque principal?** O motivo para alugar que vira o título: ocasião (Carnaval), piscina, perto do mar, casa para grupos.
+3. **Quais datas anunciar?** As livres que encontrou, com os totais. Várias respostas.
+4. **Que outros pontos mostrar?** Churrasqueira, quartos com ar, pets, vagas, Wi-Fi. Várias respostas; viram as imagens 2 e 3.
+
+**Bloco 2, a campanha:**
+1. **Qual o valor diário máximo?** Mínimo da Meta, R$ 10, R$ 20, R$ 50. É um teto: nunca passar dele.
+2. **Quer acompanhar os números diariamente?** Todo dia às 11h; todo dia em outro horário; só um resumo no fim; não.
+3. **Até quando o anúncio roda?** 7 dias, 14 dias, até a véspera da data principal.
+4. **De onde vêm os hóspedes?** Sugerir as cidades grandes a até 3 ou 4 horas de carro. Várias respostas.
+
+**Perguntar também, só quando fizer diferença:**
+- para quantas pessoas é o preço, se o total mudar com o número de hóspedes (padrão: lotação máxima);
+- se o preço aparece na arte ou só as datas;
+- para quem é a casa: famílias, casais, grupos de amigos;
+- qual perfil do Instagram assina, se houver mais de um;
+- se há algo que não deve aparecer: um ambiente, uma regra, o endereço;
+- o que houver de contraditório ou faltando no anúncio.
+
+Se a pessoa disser "escolhe você", seguir com as recomendadas e contar quais foram. Isso não vale para o valor diário máximo, que é sempre dela. Se o mínimo da Meta passar do teto, parar e perguntar.
+
+## 5. Criar as artes
+
 Para ter os arquivos, nesta ordem:
 1. pedir os originais, se a pessoa tiver fácil (qualidade melhor);
 2. abrir cada foto em tamanho grande no navegador e capturar a tela. Se não couber inteira, capturar em partes e juntar com Pillow, com 1080 px ou mais de largura. Conferir se as emendas não aparecem.
 
 Não alterar a casa: nada de apagar defeitos, trocar o céu ou criar ambientes. Só corte, sombra e texto.
-
-## 5. Criar as artes
 
 Copiar `references/exemplo.json`, preencher e rodar:
 
