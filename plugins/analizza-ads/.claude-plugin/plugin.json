@@ -1,0 +1,9 @@
+{
+  "name": "analizza-ads",
+  "description": "Skills da Analizza para anunciar casas do Airbnb no Instagram",
+  "version": "0.1.0",
+  "author": {
+    "name": "Diego Lirio",
+    "email": "diegolirio.dl@gmail.com"
+  }
+}
