@@ -1,0 +1,34 @@
+{
+  "cor_fundo": "#0E3F3C",
+  "cor_sombra": "#082628",
+  "capa": {
+    "foto": "fotos/piscina.jpg",
+    "foco": "50% 35%",
+    "titulo": "Carnaval\nna praia",
+    "destaque": "5 a 10 de fevereiro",
+    "apoio": "Casa com piscina para até 10 pessoas,\na 700 m do mar"
+  },
+  "diferenciais": [
+    {"foto": "fotos/churrasqueira.jpg", "foco": "50% 60%", "texto": "topo", "titulo": "Churrasco ao lado\nda piscina"},
+    {"foto": "fotos/quarto.jpg", "foco": "50% 45%", "texto": "base", "titulo": "3 quartos,\ntodos com ar", "apoio": "Wi-Fi, 3 vagas e aceita pets"}
+  ],
+  "datas": {
+    "foto": "fotos/piscina-2.jpg",
+    "foco": "50% 60%",
+    "titulo": "Datas livres",
+    "linhas": [
+      {"nome": "Carnaval", "periodo": "5 a 10 fev, 5 noites", "preco": "R$ 0.000"},
+      {"nome": "Fim de semana", "periodo": "15 a 17 jan, 2 noites", "preco": "R$ 0.000"}
+    ],
+    "rodape": "Total para até 10 pessoas no Airbnb em DD/MM. Sujeito a alteração."
+  },
+  "vertical": {
+    "foto": "fotos/piscina.jpg",
+    "foco": "50% 50%",
+    "titulo": "Carnaval\nna praia",
+    "destaque": "5 a 10 de fevereiro",
+    "apoio": "Piscina e 3 quartos com ar",
+    "preco": "R$ 0.000",
+    "condicao": "por 5 noites, até 10 pessoas"
+  }
+}

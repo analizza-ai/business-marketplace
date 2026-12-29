@@ -5,7 +5,7 @@ Marketplace de plugins de negócio da Analizza.
 | Plugin | Descrição |
 | --- | --- |
 | `analizza-leiloes` | Skills para análise de leilão de imóveis |
-| `analizza-ads` | Skills para criar e acompanhar anúncios pagos no Instagram |
+| `analizza-ads` | Skills para anunciar casas do Airbnb no Instagram |
 
 ## Instalação por harness
 
@@ -55,7 +55,7 @@ O `agy` reconhece este repositório como um diretório de plugins em lote (bulk 
 
 | Skill | O que faz |
 | --- | --- |
-| `insta-ads` | Cria um anúncio pago no Instagram pelo Gerenciador de Anúncios, sem aparecer na grade do perfil. Pergunta o valor diário máximo e se a pessoa quer acompanhar os números todo dia, monta artes, texto e público, publica só com aprovação, confere o post e entrega o link. Precisa do Claude com acesso ao Chrome da pessoa, já logado na Meta. |
+| `insta-airbnb-ads` | Recebe o link de uma casa no Airbnb, busca fotos, destaques, datas e preços, monta as artes com as melhores fotos e publica o anúncio no Instagram pela Meta, sem aparecer na grade do perfil. Pergunta o valor diário máximo e se a pessoa quer acompanhar os números todo dia, publica só com aprovação e entrega o link do post. Precisa do Claude com acesso ao Chrome da pessoa, já logado na Meta. |
 
 ## Publicando uma versão
 
@@ -91,7 +91,7 @@ plugins/analizza-leiloes/
 ├── .claude-plugin/plugin.json      # manifesto do plugin (Claude Code)
 ├── .codex-plugin/plugin.json       # manifesto do plugin (Codex)
 └── skills/                         # uma pasta por skill, fonte única para os dois harnesses
-plugins/analizza-ads/               # mesma estrutura, skill insta-ads
+plugins/analizza-ads/               # mesma estrutura, skill insta-airbnb-ads
 tools/                              # validador do catálogo e dos manifestos multi-harness
 docs/superpowers/specs/             # decisões de design
 docs/superpowers/plans/             # planos de implementação
